@@ -1,0 +1,1 @@
+command! HollowKnight colorscheme hollow-knight
