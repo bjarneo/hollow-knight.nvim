@@ -1,15 +1,15 @@
-# Serenity
+# Hollow Knight
 
 A simple, elegant, and dark theme for Neovim.
 
 <p align="center">
-  <img src="theme.png" alt="Serenity Theme Preview">
+  <img src="theme.png" alt="Hollow Knight Theme Preview">
 </p>
 
-> A quiet mind, a steady hand,  
-> Across the code, a peaceful land.  
-> No raging seas, no fiery gleam,  
-> Just the calm flow of a gentle stream.  
+> In halls of green and paths of grey,  
+> A silent knight will find their way.  
+> With nail and soul, a kingdom's fate,  
+> Through darkened lands, they navigate.   
 
 ## Installation
 
@@ -21,10 +21,10 @@ Add the following to your `lazy.nvim` configuration:
 
 ```lua
 {
-  "bjarneo/serenity.nvim",
+  "bjarneo/hollow-knight.nvim",
   priority = 1000,
   config = function()
-    vim.cmd([[colorscheme serenity]])
+    vim.cmd([[colorscheme hollow-knight]])
   end,
 }
 ```
@@ -34,5 +34,11 @@ Add the following to your `lazy.nvim` configuration:
 To use the theme, add the following to your `init.lua`:
 
 ```lua
-vim.cmd.colorscheme "serenity"
+vim.cmd.colorscheme "hollow-knight"
 ```
+
+## Omarchy theme
+https://github.com/bjarneo/omarchy-hollow-knight-theme
+
+## X.com
+https://x.com/iamdothash
